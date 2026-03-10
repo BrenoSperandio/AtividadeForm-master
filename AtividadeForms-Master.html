@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Usuário</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div>
+        <!-- DIV SERVE COMO CONTAINER DE DADOS E OUTRAS TAGAS(GUARDAR) -->
+        <div> 
+
+            <!-- FORMULÁRIO -->
+            <form action="banco.php" method="post">
+            <h1> Cadastrar usuário </h1>
+
+            <!-- PRIMEIRO FORMULÁRIO: DADOS PESSOAIS -->
+            <fieldset>
+            <legend>Cadastro de Clente</legend>
+            <label for="txtnome">Nome Completo:</label>
+            <input type="text" name="nome" id="txtnome">
+
+            <label for="txtemail">Email:</label>
+            <input type="text" name="email" id="Email">
+
+            <label for="txtsenha">Senha:</label>
+            <input type="password" name="senha" id="txtsenha">
+
+            <label for="txtconfirma">Confirme senha:</label>
+            <input type="password" name="confirme senha" id="txtconfirma">
+
+            Idade:
+            <input type="radio" name="Idade" id="mais de 18 anos">
+            <label for="Idade">Mais de 18 anos</label>
+
+             <input type="radio" name="Idade" id="mais de 18 anos">
+            <label for="Idade">Menos de 18 anos</label>
+            </fieldset>
+            <!-- SEGUNDO FORMULÁRIO: DADOS DE PERFIL -->
+            <fieldset>
+
+                <legend>Perfil</legend>
+                <textarea name="descricao" id="descricao"></textarea>
+
+                <label for="txtperfil">Perfil Trabalho:</label>
+                <select name="Trabalho" id="Perfil">
+                    <optgroup label="Web">
+                        <option value="python_on"> Sou bom em python</option>
+                        <option value="Java_on"> Sou bom em Java</option>
+                        <option value="CSS_on"> Sou bom em CSS</option>
+                    </optgroup>
+                    <optgroup label="Mobile">
+                        <option value="Samsung_on"> Sou bom em Samsung</option>
+                        <option value="Apple_on"> Sou bom em Apple</option>
+                        <option value="Motorola_on"> Sou bom em Motorola</option>
+                    </optgroup>
+                    <optgroup label="Redes">
+                        <option value="switch_on"> Sou bom em Switchs</option>
+                        <option value="roteador_on"> Sou bom em Roteadores</option>
+                        <option value="AP_on"> Sou bom em Acess Point</option>
+
+                    </optgroup>   
+                </select>
+                
+                <label for="interesse">Interesses:</label>
+                <input type="checkbox" name="Programador" id="interesse" value="interesse_programador">
+
+                <label for="Programador">Programador</label> <br>
+                
+                <input type="checkbox" name="Design" id="interesse" value="interesse_design">
+                <label for="Design">Design</label><br>
+                
+                <input type="checkbox" name="Analista" id="interesse" value="interesse_analista">
+                <label for="Analista">Analista</label>
+            </fieldset>
+            <br>
+            <button type="submit">Enviar dados</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
